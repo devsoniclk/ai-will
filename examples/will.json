@@ -1,0 +1,30 @@
+{
+  "spec": "ai-will/0.1",
+  "testator": "Your name",
+  "executor": "Executor name and how to reach them",
+  "signed": "YYYY-MM-DD",
+  "beneficiaries": [
+    {
+      "id": "b1",
+      "name": "Beneficiary name"
+    }
+  ],
+  "assets": [
+    {
+      "id": "assistant-memory",
+      "kind": "memory",
+      "provider": "Your AI assistant",
+      "disposition": "export-then-delete",
+      "beneficiary": "b1",
+      "access_hint": "Password manager entry 'AI assistant'",
+      "notes": "Export only, do not keep using it."
+    },
+    {
+      "id": "trading-agent",
+      "kind": "agent",
+      "provider": "Your agent host",
+      "disposition": "delete",
+      "description": "the automated agent and its API keys"
+    }
+  ]
+}

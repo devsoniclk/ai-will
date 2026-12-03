@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-will"
+version = "0.1.0"
+description = "A will for your AI assets: memories, agents, accounts, with an executor checklist."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+ai-will = "ai_will.cli:main"
+
+[tool.setuptools]
+packages = ["ai_will"]
