@@ -16,3 +16,9 @@ Each asset gets one disposition: delete, export-then-delete, transfer, archive, 
 **No secrets in the will.** The validator rejects anything that looks like an API key, token or password; point to a password manager entry instead.
 
 This is a planning tool, not legal advice. Check how your jurisdiction treats digital assets and include the file by reference in a proper will. MIT licensed, no dependencies.
+
+## Tests
+
+```bash
+python3 -m unittest discover -s tests
+```
